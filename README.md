@@ -6,6 +6,12 @@ A static multi-page frontend project presenting robotics team activities, design
 
 [![Site links](https://github.com/SupreetS2008/Redwing-tech/actions/workflows/ci.yml/badge.svg)](https://github.com/SupreetS2008/Redwing-tech/actions/workflows/ci.yml)
 
+## Project preview
+
+![Redwing Robotics CAD and engineering work](https://raw.githubusercontent.com/SupreetS2008/SupreetS2008/main/assets/projects/best.jpg)
+
+Engineering documentation from the robotics program; see the [live site](https://supreets2008.github.io/Redwing-tech/index.html) for the actual interface.
+
 ## Technology
 
 HTML and CSS, with browser-side interaction and visual design. The site includes a landing page and dedicated pages to explain the team's engineering and outreach work.
